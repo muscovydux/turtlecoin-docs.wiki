@@ -107,6 +107,6 @@ Now you can start the miner using the start script:
 
 # Conclusion
 
-Happy mining and make sure to support small pools and keep TurtleCoin mining decentralized.
+Happy mining and make sure to support small pools and keep TurtleCoin mining decentralized!
 
 
